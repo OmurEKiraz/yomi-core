@@ -569,9 +569,9 @@
   "horimiya": {
     "name": "Horimiya",
     "type": "dynamic",
-    "base_domain": "readhorimiya.com",
-    "test_path": "/manga/horimiya-vol-1-chapter-1v2-page-1",
-    "url_pattern": "{mirror}/manga/horimiya-vol-1-chapter-1v2-page-{chapter}"
+    "base_domain": "read-horimiya.online",
+    "test_path": "/manga/horimiya-chapter-1",
+    "url_pattern": "{mirror}/manga/horimiya-chapter-{chapter}"
   },
   "houseki-no-kuni": {
     "name": "Houseki No Kuni",
