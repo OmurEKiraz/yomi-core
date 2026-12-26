@@ -13,6 +13,13 @@
     "test_path": "/manga/a-business-proposal-chapter-1",
     "url_pattern": "{mirror}/manga/a-business-proposal-chapter-{chapter}"
   },
+    "call-of-the-night": {
+    "name": "Call of the Night",
+    "type": "dynamic",
+    "base_domain": "callofthenight.site",
+    "test_path": "/chapters/1/",
+    "url_pattern": "{mirror}/chapters/{chapter}/"
+  },
   "absolute-regression": {
     "name": "Absolute Regression",
     "type": "dynamic",
